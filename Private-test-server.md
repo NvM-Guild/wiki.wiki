@@ -13,6 +13,8 @@ wow.nvm.ninja
 
 `.ins un all` reset targets raid ids
 
+`.namego` ports a player to the GM
+`.goname` ports the GM to the player
 
 
 [List of item codes](https://gist.github.com/tristanwagner/0e59d1ce4ec1e7aafbbc731bcea865f5)
