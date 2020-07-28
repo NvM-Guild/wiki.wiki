@@ -14,7 +14,16 @@ wow.nvm.ninja
 `.ins un all` reset targets raid ids
 
 `.namego` ports a player to the GM
+
 `.goname` ports the GM to the player
+
+`.modify speed 4` modifies the speed of the player
+
+`.learn gm_all` learn all gm skills
+
+`.respawn` respawns the targeted boss
+
+`.revive` revives the player
 
 
 [List of item codes](https://gist.github.com/tristanwagner/0e59d1ce4ec1e7aafbbc731bcea865f5)
