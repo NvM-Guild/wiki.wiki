@@ -25,6 +25,8 @@ wow.nvm.ninja
 
 `.revive` revives the player
 
+`.maxskill` learn all weapon skills
+
 
 [List of item codes](https://gist.github.com/tristanwagner/0e59d1ce4ec1e7aafbbc731bcea865f5)
 
